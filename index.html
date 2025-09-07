@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+div{
+    margin: 10vh auto;
+    width: fit-content;
+    padding: 20px ;
+    border-radius: 10px;
+    animation: div 0.8s linear infinite ;
+     border:2px solid rgba(137, 43, 226);
+
+}
+
+@keyframes div {
+    0%{
+       box-shadow: 3px 3px 40px rgba(137, 43, 226, 0.594);
+      
+    }
+
+    25%{
+        box-shadow: 3px 3px 40px rgba(137, 43, 226, 0.594);
+       
+    }
+
+50%{
+   box-shadow: 3px 3px 45px rgba(137, 43, 226, 0.594);
+  
+}
+
+75%{
+   box-shadow: 3px 3px 50px rgba(137, 43, 226, 0.594);
+     
+}
+
+100%{
+   box-shadow: 3px 3px 55px rgba(137, 43, 226, 0.594);
+  
+}
+}
+
+
+
+h2{
+    padding: 15px;
+    color: blueviolet;
+    font-size: 3em;
+   text-shadow: -1px 1px 1px white;
+}
+
+button{
+   background-image: linear-gradient(300deg,rgba(43, 107, 226, 0.459), rgba(89, 255, 0, 0.358));
+padding: 7px 20px;
+border-radius: 20px;
+color: rgb(0, 30, 30);
+font-weight: 700;
+border: 2px solid yellowgreen;
+}
+    </style>
+</head>
+<body>
+   <div>
+     <h2 class="heading-alert">Alert</h2>
+    <button onclick="alert('Welcome To My Website')">Click On It</button>
+    <h2>Prompt</h2>
+    <button onclick="prompt('Enter Your Age')">Enter Your Age</button>
+    <button onclick='prompt("Enter Your Course")'>Enter Your Course</button>
+   </div>
+    <script>
+        var userName = prompt("Enter Your Name")
+         var fatherName = prompt("Enter Your FatherName")
+         alert("welcome"+" "+userName+" "+fatherName)
+    </script>
+</body>
+</html>
