@@ -117,12 +117,12 @@ if (!isNaN(userName)) {
                                 var percentage = (totalMarks / 300) * 100;
                                 var grade = "";
 
-                                if (percentage >= 90) grade = "Grade: A1";
-                                else if (percentage >= 80) grade = "Grade: A";
-                                else if (percentage >= 70) grade = "Grade: B";
-                                else if (percentage >= 60) grade = "Grade: C";
-                                else if (percentage >= 50) grade = "Grade: D";
-                                else grade = "Grade: Fail";
+                                if (percentage >= 90) grade = "A1";
+                                else if (percentage >= 80) grade = "A";
+                                else if (percentage >= 70) grade = "B";
+                                else if (percentage >= 60) grade = "C";
+                                else if (percentage >= 50) grade = "D";
+                                else grade = "Fail";
 document.writeln('<h1 style="color:white; font-size:3em; margin:5vh ">Marksheet</h1>')
                                 document.writeln(`<table border="1" style="margin:5vh auto; border:1px solid blueviolet; color:white;height:30vh; width:60vw; font-size:2em;">
                   <tr><th style="border:1px solid blueviolet;">Name</th><td style="border:1px solid blueviolet;">${userName}</td></tr>
@@ -131,7 +131,7 @@ document.writeln('<h1 style="color:white; font-size:3em; margin:5vh ">Marksheet<
                   <tr><th style="border:1px solid blueviolet;">Urdu</th><td style="border:1px solid blueviolet;">${urduMarks}</td></tr>
                   <tr><th style="border:1px solid blueviolet;">Total Marks</th><td style="border:1px solid blueviolet;">300</td></tr>
                   <tr><th style="border:1px solid blueviolet;">Obtained Marks</th><td style="border:1px solid blueviolet;">${totalMarks}</td></tr>
-                  <tr><th style="border:1px solid blueviolet;">Percentage</th><td style="border:1px solid blueviolet;">${percentage}%</td></tr>
+                  <tr><th style="border:1px solid blueviolet;">Percentage</th><td style="border:1px solid blueviolet;">${parseInt(percentage)}%</td></tr>
                   <tr><th style="border:1px solid blueviolet;">Grade</th><td style="border:1px solid blueviolet;">${grade}</td></tr>
                 </table>`);
                         }
